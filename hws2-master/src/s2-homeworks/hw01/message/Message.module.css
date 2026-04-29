@@ -1,0 +1,72 @@
+.message {
+    grid-row: 2;
+    grid-column: 1;
+}
+
+.imageAndText {
+    display: flex;
+    flex-direction: row;
+}
+
+.imageAndText img {
+    width: 48px;
+    height: 48px;
+    margin-top: 10px;
+}
+
+.text {
+    background-color: #F5F7FB;
+    padding: 8px 25px 8px 12px;
+    border-radius: 20px;
+    box-shadow: 0px 1px 2px 0px rgba(29, 33, 38, 0.1),
+
+        0px 5px 20px 0px rgba(29, 33, 38, 0.03);
+    padding-bottom: 5px;
+    position: relative;
+    padding: 8px 25px 8px 12px;
+    border-radius: 20px 20px 20px 0px;
+    display: flex;
+
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-left: 10px;
+
+
+
+}
+
+.text:after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-bottom: 10px solid #F5F7FB;
+    border-left: 10px solid transparent;
+    bottom: 0px;
+    left: -9px;
+    filter: drop-shadow(-2px 1px 1px rgba(29, 33, 38, 0.1));
+    z-index: 10;
+}
+
+.name {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.messageText {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+.time {
+    font-size: 10px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    padding-left: 10px;
+}
